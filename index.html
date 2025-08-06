@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webster Thomas High School Guide - Titan Success Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'titan-blue': '#1e40af',
+                        'titan-navy': '#1e3a8a',
+                        'titan-gold': '#fbbf24',
+                        'titan-light': '#dbeafe'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Dark mode setup -->
+    <script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+
+    <!-- Navigation -->
+    <nav class="bg-titan-navy text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-graduation-cap text-titan-gold text-2xl"></i>
+                    <h1 class="text-xl font-bold">Webster Thomas Guide</h1>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+                
+                <!-- Desktop menu -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="nav-link hover:text-titan-gold transition-colors">Home</a>
+                    <a href="#academics" class="nav-link hover:text-titan-gold transition-colors">Academics</a>
+                    <a href="#extracurriculars" class="nav-link hover:text-titan-gold transition-colors">Extra Curriculars</a>
+                    <a href="#faqs" class="nav-link hover:text-titan-gold transition-colors">FAQs</a>
+                    <a href="#about" class="nav-link hover:text-titan-gold transition-colors">About</a>
+                    <a href="#donate" class="nav-link hover:text-titan-gold transition-colors">Donate</a>
+                </div>
+            </div>
+            
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#home" class="block py-2 hover:text-titan-gold transition-colors">Home</a>
+                <a href="#academics" class="block py-2 hover:text-titan-gold transition-colors">Academics</a>
+                <a href="#extracurriculars" class="block py-2 hover:text-titan-gold transition-colors">Extra Curriculars</a>
+                <a href="#faqs" class="block py-2 hover:text-titan-gold transition-colors">FAQs</a>
+                <a href="#about" class="block py-2 hover:text-titan-gold transition-colors">About</a>
+                <a href="#donate" class="block py-2 hover:text-titan-gold transition-colors">Donate</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-titan-blue to-titan-navy text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Webster Thomas High School
+                <span class="text-titan-gold">Success Guide</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                Your comprehensive guide to making the most of your Webster Thomas experience. 
+                From course selection to college prep - we've got you covered!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#academics" class="bg-titan-gold text-titan-navy px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition-colors">
+                    Explore Academics
+                </a>
+                <a href="#extracurriculars" class="border-2 border-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-titan-navy transition-colors">
+                    Find Your Passion
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <i class="fas fa-book text-4xl text-titan-blue mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-800">100+</h3>
+                    <p class="text-gray-600">Course Offerings</p>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-users text-4xl text-titan-blue mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-800">50+</h3>
+                    <p class="text-gray-600">Clubs & Activities</p>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-trophy text-4xl text-titan-gold mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-800">Top 10%</h3>
+                    <p class="text-gray-600">NY State Ranking</p>
+                </div>
+                <div class="p-6">
+                    <i class="fas fa-graduation-cap text-4xl text-titan-blue mb-4"></i>
+                    <h3 class="text-2xl font-bold text-gray-800">95%+</h3>
+                    <p class="text-gray-600">College Acceptance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="py-16 bg-titan-light">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-titan-navy mb-12">Academic Excellence</h2>
+            
+            <!-- Course Selection Subsection -->
+            <div class="mb-12">
+                <h3 class="text-3xl font-bold text-titan-blue mb-8">Course Selection Guide</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Grade 8 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-seedling text-3xl text-green-500 mb-3"></i>
+                            <h4 class="text-xl font-bold text-gray-800">Grade 8</h4>
+                            <p class="text-gray-600">Building Foundations</p>
+                        </div>
+                        <button onclick="showGradeInfo(8)" class="w-full bg-titan-blue text-white py-2 rounded hover:bg-titan-navy transition-colors">
+                            View Course Options
+                        </button>
+                    </div>
+
+                    <!-- Grade 9 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-rocket text-3xl text-blue-500 mb-3"></i>
+                            <h4 class="text-xl font-bold text-gray-800">Grade 9</h4>
+                            <p class="text-gray-600">Fresh Start</p>
+                        </div>
+                        <button onclick="showGradeInfo(9)" class="w-full bg-titan-blue text-white py-2 rounded hover:bg-titan-navy transition-colors">
+                            View Course Options
+                        </button>
+                    </div>
+
+                    <!-- Grade 10 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-mountain text-3xl text-purple-500 mb-3"></i>
+                            <h4 class="text-xl font-bold text-gray-800">Grade 10</h4>
+                            <p class="text-gray-600">Exploring Interests</p>
+                        </div>
+                        <button onclick="showGradeInfo(10)" class="w-full bg-titan-blue text-white py-2 rounded hover:bg-titan-navy transition-colors">
+                            View Course Options
+                        </button>
+                    </div>
+
+                    <!-- Grade 11 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-star text-3xl text-titan-gold mb-3"></i>
+                            <h4 class="text-xl font-bold text-gray-800">Grade 11</h4>
+                            <p class="text-gray-600">College Prep Focus</p>
+                        </div>
+                        <button onclick="showGradeInfo(11)" class="w-full bg-titan-blue text-white py-2 rounded hover:bg-titan-navy transition-colors">
+                            View Course Options
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Academic Resources -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- GPA Guide -->
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-chart-line text-2xl text-titan-blue mr-3"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">GPA Calculator & Guide</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Understand how your GPA is calculated and strategies to improve it.</p>
+                    <button onclick="showGPAInfo()" class="bg-titan-blue text-white px-6 py-2 rounded hover:bg-titan-navy transition-colors">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Academic Resources -->
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-tools text-2xl text-titan-blue mr-3"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Study Resources</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Tutoring, study groups, online resources, and academic support.</p>
+                    <button onclick="showResources()" class="bg-titan-blue text-white px-6 py-2 rounded hover:bg-titan-navy transition-colors">
+                        Access Resources
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra Curriculars Section -->
+    <section id="extracurriculars" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-titan-navy mb-12">Extra Curricular Activities</h2>
+            
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto mb-12">
+                <div class="relative">
+                    <input type="text" id="club-search" placeholder="Search clubs and activities..." 
+                           class="w-full px-4 py-3 pl-12 text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-titan-blue focus:border-transparent">
+                    <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <!-- Club Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="clubs-container">
+                <!-- Academic Clubs -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-brain text-4xl text-titan-blue mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Academic Clubs</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• National Honor Society</li>
+                        <li>• Math Honor Society</li>
+                        <li>• Science Olympiad</li>
+                        <li>• Debate Team</li>
+                        <li>• Model UN</li>
+                        <li>• Academic Decathlon</li>
+                    </ul>
+                    <button onclick="showClubCategory('academic')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Academic Clubs →
+                    </button>
+                </div>
+
+                <!-- Arts & Culture -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-palette text-4xl text-purple-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Arts & Culture</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Drama Club</li>
+                        <li>• Art Club</li>
+                        <li>• Band & Orchestra</li>
+                        <li>• Chorus</li>
+                        <li>• Photography Club</li>
+                        <li>• Creative Writing</li>
+                    </ul>
+                    <button onclick="showClubCategory('arts')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Arts Clubs →
+                    </button>
+                </div>
+
+                <!-- Sports & Recreation -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-running text-4xl text-green-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Sports & Recreation</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Varsity Sports</li>
+                        <li>• JV Sports</li>
+                        <li>• Intramural Sports</li>
+                        <li>• Fitness Club</li>
+                        <li>• Outdoor Adventure</li>
+                        <li>• Yoga Club</li>
+                    </ul>
+                    <button onclick="showClubCategory('sports')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Sports →
+                    </button>
+                </div>
+
+                <!-- Service & Leadership -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-hands-helping text-4xl text-red-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Service & Leadership</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Student Government</li>
+                        <li>• Key Club</li>
+                        <li>• Volunteer Club</li>
+                        <li>• Environmental Club</li>
+                        <li>• Peer Tutoring</li>
+                        <li>• Community Service</li>
+                    </ul>
+                    <button onclick="showClubCategory('service')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Service Clubs →
+                    </button>
+                </div>
+
+                <!-- Technology & Innovation -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-laptop-code text-4xl text-titan-blue mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Technology & Innovation</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Robotics Team</li>
+                        <li>• Computer Science Club</li>
+                        <li>• Coding Club</li>
+                        <li>• Tech Support Team</li>
+                        <li>• Web Design Club</li>
+                        <li>• Game Development</li>
+                    </ul>
+                    <button onclick="showClubCategory('technology')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Tech Clubs →
+                    </button>
+                </div>
+
+                <!-- Special Interest -->
+                <div class="bg-titan-light rounded-lg p-8">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-star text-4xl text-titan-gold mb-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">Special Interest</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Anime Club</li>
+                        <li>• Chess Club</li>
+                        <li>• Gaming Club</li>
+                        <li>• Cultural Clubs</li>
+                        <li>• Language Clubs</li>
+                        <li>• Book Club</li>
+                    </ul>
+                    <button onclick="showClubCategory('special')" class="mt-4 text-titan-blue hover:text-titan-navy font-semibold">
+                        View All Special Interest →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faqs" class="py-16 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-titan-navy mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="faq-toggle w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(1)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-gray-800">How do I choose the right courses for my grade level?</h3>
+                            <i class="fas fa-chevron-down text-gray-500 transform transition-transform" id="faq-icon-1"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6" id="faq-content-1">
+                        <p class="text-gray-600">
+                            Start by reviewing our grade-specific course guides above. Consider your interests, college goals, 
+                            and speak with your guidance counselor. We recommend balancing challenging courses with manageable workloads 
+                            and including subjects you're passionate about.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="faq-toggle w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(2)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-gray-800">What GPA do I need for college admission?</h3>
+                            <i class="fas fa-chevron-down text-gray-500 transform transition-transform" id="faq-icon-2"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6" id="faq-content-2">
+                        <p class="text-gray-600">
+                            GPA requirements vary by college. Generally, a 3.5+ GPA opens doors to many good schools, 
+                            while 3.8+ is competitive for top universities. However, colleges look at the whole picture 
+                            including extracurriculars, essays, and test scores. Check our GPA guide for more details.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="faq-toggle w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(3)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-gray-800">How many extracurriculars should I join?</h3>
+                            <i class="fas fa-chevron-down text-gray-500 transform transition-transform" id="faq-icon-3"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6" id="faq-content-3">
+                        <p class="text-gray-600">
+                            Quality over quantity! It's better to be deeply involved in 2-4 activities that you're passionate about 
+                            rather than superficially participating in many. Colleges value leadership roles and long-term commitment 
+                            more than a long list of memberships.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="faq-toggle w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(4)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-gray-800">When should I start thinking about college?</h3>
+                            <i class="fas fa-chevron-down text-gray-500 transform transition-transform" id="faq-icon-4"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6" id="faq-content-4">
+                        <p class="text-gray-600">
+                            It's never too early! Grade 9: Focus on building strong study habits and exploring interests. 
+                            Grade 10: Start researching colleges and potential majors. Grade 11: Take standardized tests, 
+                            visit colleges, and narrow down your list. Grade 12: Apply and make your final decision.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="faq-toggle w-full text-left p-6 focus:outline-none" onclick="toggleFAQ(5)">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-gray-800">How can I get involved in starting a new club?</h3>
+                            <i class="fas fa-chevron-down text-gray-500 transform transition-transform" id="faq-icon-5"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6" id="faq-content-5">
+                        <p class="text-gray-600">
+                            Starting a club shows great leadership! You'll need a faculty advisor, a constitution, 
+                            and typically 10+ interested students. Contact the Student Activities office for the official process. 
+                            Make sure there's genuine interest and that you're committed to leading the organization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-titan-light">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-titan-navy mb-8">About This Guide</h2>
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                <i class="fas fa-heart text-4xl text-red-500 mb-6"></i>
+                <p class="text-lg text-gray-700 mb-6">
+                    This guide was created by Webster Thomas students, for Webster Thomas students. 
+                    Our mission is to help every Titan make the most of their high school experience 
+                    and successfully prepare for their future.
+                </p>
+                <p class="text-gray-600 mb-6">
+                    Whether you're just starting 8th grade or preparing for senior year, we've compiled 
+                    insider knowledge, tips, and resources to help you navigate academics, find your passions, 
+                    and build a strong foundation for college and beyond.
+                </p>
+                <div class="border-t pt-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Have suggestions or want to contribute?</h3>
+                    <p class="text-gray-600 mb-4">
+                        This is a living document that improves with student input. 
+                        We're always looking for feedback and contributors!
+                    </p>
+                    <button onclick="showFeedbackForm()" class="bg-titan-blue text-white px-6 py-3 rounded-lg hover:bg-titan-navy transition-colors">
+                        <i class="fas fa-comment mr-2"></i>
+                        Send Feedback
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-titan-navy mb-8">Support This Project</h2>
+            <div class="bg-titan-light rounded-lg p-8">
+                <i class="fas fa-coffee text-4xl text-titan-gold mb-6"></i>
+                <p class="text-lg text-gray-700 mb-6">
+                    This guide is completely free and always will be. If it's helped you or someone you know, 
+                    consider supporting the project with a small donation to help with hosting costs and future improvements.
+                </p>
+                <p class="text-gray-600 mb-8">
+                    Every contribution, no matter how small, helps us maintain and expand this resource for current and future Titans!
+                </p>
+                
+                <!-- Placeholder for payment links -->
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg p-4 max-w-md mx-auto">
+                        <h3 class="font-semibold text-gray-800 mb-4">Choose your preferred method:</h3>
+                        <div class="space-y-3">
+                            <!-- You can replace these with your actual payment links -->
+                            <a href="#" class="block bg-green-500 text-white py-2 px-4 rounded hover:bg-green-600 transition-colors">
+                                <i class="fab fa-paypal mr-2"></i> PayPal
+                            </a>
+                            <a href="#" class="block bg-purple-500 text-white py-2 px-4 rounded hover:bg-purple-600 transition-colors">
+                                <i class="fas fa-dollar-sign mr-2"></i> CashApp
+                            </a>
+                            <a href="#" class="block bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600 transition-colors">
+                                <i class="fas fa-credit-card mr-2"></i> Venmo
+                            </a>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-500">
+                        All donations are voluntary and go directly to project maintenance and expansion.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-titan-navy text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Webster Thomas Guide</h3>
+                    <p class="text-gray-300">
+                        Empowering Titans to achieve academic excellence and discover their potential.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#academics" class="hover:text-titan-gold transition-colors">Academics</a></li>
+                        <li><a href="#extracurriculars" class="hover:text-titan-gold transition-colors">Clubs</a></li>
+                        <li><a href="#faqs" class="hover:text-titan-gold transition-colors">FAQs</a></li>
+                        <li><a href="#about" class="hover:text-titan-gold transition-colors">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact</h3>
+                    <p class="text-gray-300 mb-2">
+                        <i class="fas fa-school mr-2"></i>
+                        Webster Thomas High School
+                    </p>
+                    <p class="text-gray-300">
+                        Made with <i class="fas fa-heart text-red-500"></i> by Webster Thomas students
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Webster Thomas High School Guide. Created for students, by students.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for detailed content -->
+    <div id="content-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+                <h2 id="modal-title" class="text-2xl font-bold text-gray-800"></h2>
+                <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <div id="modal-content" class="p-6">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // FAQ toggle functionality
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Grade info modal content
+        function showGradeInfo(grade) {
+            const title = `Grade ${grade} Course Selection`;
+            let content = '';
+            
+            switch(grade) {
+                case 8:
+                    content = `
+                        <div class="space-y-6">
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <h3 class="font-semibold text-green-800 mb-2">Building Your Foundation</h3>
+                                <p class="text-green-700">Grade 8 is all about establishing strong study habits and exploring your interests.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Required Courses:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>English Language Arts 8</li>
+                                    <li>Mathematics (Pre-Algebra or Algebra I)</li>
+                                    <li>Social Studies 8</li>
+                                    <li>Science 8</li>
+                                    <li>Physical Education/Health</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Elective Options:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>Art</li>
+                                    <li>Music (Band, Chorus, Orchestra)</li>
+                                    <li>Technology</li>
+                                    <li>World Languages (Spanish, French)</li>
+                                    <li>Study Skills</li>
+                                </ul>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-2">Pro Tips for 8th Grade:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-blue-700">
+                                    <li>Focus on building strong organizational skills</li>
+                                    <li>Try different electives to discover your interests</li>
+                                    <li>Consider starting a world language early</li>
+                                    <li>Get involved in at least one extracurricular activity</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                case 9:
+                    content = `
+                        <div class="space-y-6">
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h3 class="font-semibold text-blue-800 mb-2">Welcome to High School!</h3>
+                                <p class="text-blue-700">Grade 9 is your fresh start. Focus on adjustment and building a strong GPA foundation.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Core Requirements:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>English 9 or English 9 Honors</li>
+                                    <li>Mathematics (Algebra I, Geometry, or higher)</li>
+                                    <li>Global History and Geography 9</li>
+                                    <li>Earth Science or Biology</li>
+                                    <li>Physical Education/Health</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Recommended Electives:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>World Language (continue from 8th grade or start new)</li>
+                                    <li>Art, Music, or Technology</li>
+                                    <li>Business or Family Consumer Sciences</li>
+                                    <li>Additional math or science if accelerated</li>
+                                </ul>
+                            </div>
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-yellow-800 mb-2">Success Strategies:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-yellow-700">
+                                    <li>Adjust to the increased workload gradually</li>
+                                    <li>Join 1-2 clubs that interest you</li>
+                                    <li>Build relationships with teachers</li>
+                                    <li>Start thinking about potential career interests</li>
+                                    <li>Aim for a strong GPA from the start</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                case 10:
+                    content = `
+                        <div class="space-y-6">
+                            <div class="bg-purple-50 p-4 rounded-lg">
+                                <h3 class="font-semibold text-purple-800 mb-2">Exploring Your Passions</h3>
+                                <p class="text-purple-700">Grade 10 is perfect for diving deeper into subjects you enjoy and exploring potential majors.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Core Requirements:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>English 10 or English 10 Honors</li>
+                                    <li>Mathematics (Geometry, Algebra II, or higher)</li>
+                                    <li>Global History and Geography 10</li>
+                                    <li>Biology or Chemistry</li>
+                                    <li>Physical Education/Health</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Advanced Options:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>AP World History (if qualified)</li>
+                                    <li>Honors courses in core subjects</li>
+                                    <li>Advanced Mathematics tracks</li>
+                                    <li>Continue world language study</li>
+                                </ul>
+                            </div>
+                            <div class="bg-indigo-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-indigo-800 mb-2">College Prep Focus:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-indigo-700">
+                                    <li>Start researching colleges and potential majors</li>
+                                    <li>Take on leadership roles in clubs</li>
+                                    <li>Consider summer programs or internships</li>
+                                    <li>Begin standardized test prep (PSAT/SAT)</li>
+                                    <li>Maintain strong grades for class rank</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                case 11:
+                    content = `
+                        <div class="space-y-6">
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <h3 class="font-semibold text-yellow-800 mb-2">College Preparation Intensifies</h3>
+                                <p class="text-yellow-700">Grade 11 is crucial for college admissions. Focus on challenging courses and standardized tests.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">Core Requirements:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>English 11 or AP Language and Composition</li>
+                                    <li>Mathematics (Algebra II, Pre-Calc, or Calculus)</li>
+                                    <li>US History or AP US History</li>
+                                    <li>Chemistry, Physics, or AP Science</li>
+                                    <li>Physical Education (if needed)</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-3">AP & Advanced Options:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-gray-700">
+                                    <li>AP English Language and Composition</li>
+                                    <li>AP US History</li>
+                                    <li>AP Mathematics (Calculus AB/BC, Statistics)</li>
+                                    <li>AP Sciences (Biology, Chemistry, Physics)</li>
+                                    <li>AP World Languages</li>
+                                </ul>
+                            </div>
+                            <div class="bg-red-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-red-800 mb-2">Critical Junior Year Tasks:</h4>
+                                <ul class="list-disc pl-6 space-y-1 text-red-700">
+                                    <li>Take SAT/ACT tests (aim for 2+ attempts)</li>
+                                    <li>Visit colleges and attend information sessions</li>
+                                    <li>Narrow down college list to 15-20 schools</li>
+                                    <li>Seek leadership positions in activities</li>
+                                    <li>Start building relationships for recommendation letters</li>
+                                    <li>Consider summer college programs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    break;
+            }
+            
+            showModal(title, content);
+        }
+
+        // GPA info modal
+        function showGPAInfo() {
+            const title = "GPA Calculator & Guide";
+            const content = `
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h3 class="font-semibold text-blue-800 mb-2">Understanding Your GPA</h3>
+                        <p class="text-blue-700">Your Grade Point Average (GPA) is calculated on a 4.0 scale and is crucial for college admissions.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">Grade Scale:</h4>
+                            <ul class="space-y-1 text-gray-700">
+                                <li>A+ (97-100): 4.0</li>
+                                <li>A (93-96): 4.0</li>
+                                <li>A- (90-92): 3.7</li>
+                                <li>B+ (87-89): 3.3</li>
+                                <li>B (83-86): 3.0</li>
+                                <li>B- (80-82): 2.7</li>
+                                <li>C+ (77-79): 2.3</li>
+                                <li>C (73-76): 2.0</li>
+                                <li>C- (70-72): 1.7</li>
+                                <li>Below 70: 0.0</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">Weighted GPA Boost:</h4>
+                            <ul class="space-y-1 text-gray-700">
+                                <li><strong>AP Courses:</strong> +1.0 point</li>
+                                <li><strong>Honors Courses:</strong> +0.5 point</li>
+                                <li><strong>Regular Courses:</strong> No boost</li>
+                            </ul>
+                            <div class="mt-4 p-3 bg-green-50 rounded">
+                                <p class="text-green-700 text-sm">
+                                    <strong>Example:</strong> An A in AP History = 5.0 points instead of 4.0
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-yellow-800 mb-2">GPA Improvement Strategies:</h4>
+                        <ul class="list-disc pl-6 space-y-1 text-yellow-700">
+                            <li>Take advantage of weighted courses (AP/Honors) when ready</li>
+                            <li>Focus on consistent performance rather than cramming</li>
+                            <li>Seek help early if struggling in any subject</li>
+                            <li>Use extra credit opportunities wisely</li>
+                            <li>Consider retaking courses if your school allows it</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-indigo-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-indigo-800 mb-2">College GPA Expectations:</h4>
+                        <ul class="list-disc pl-6 space-y-1 text-indigo-700">
+                            <li><strong>Ivy League/Top 20:</strong> 3.9+ weighted GPA</li>
+                            <li><strong>Top State Schools:</strong> 3.7+ weighted GPA</li>
+                            <li><strong>Good State Schools:</strong> 3.3+ weighted GPA</li>
+                            <li><strong>Community College:</strong> All GPAs welcome</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+            showModal(title, content);
+        }
+
+        // Resources modal
+        function showResources() {
+            const title = "Academic Resources & Support";
+            const content = `
+                <div class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-800 mb-3">
+                                <i class="fas fa-chalkboard-teacher mr-2"></i>
+                                Tutoring Services
+                            </h4>
+                            <ul class="space-y-1 text-blue-700">
+                                <li>• Peer tutoring program</li>
+                                <li>• Teacher office hours</li>
+                                <li>• National Honor Society tutoring</li>
+                                <li>• Subject-specific help sessions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-green-800 mb-3">
+                                <i class="fas fa-laptop mr-2"></i>
+                                Online Resources
+                            </h4>
+                            <ul class="space-y-1 text-green-700">
+                                <li>• Khan Academy (free)</li>
+                                <li>• College Board SAT prep</li>
+                                <li>• Coursera/edX courses</li>
+                                <li>• Webster Thomas online portal</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-purple-800 mb-3">
+                                <i class="fas fa-users mr-2"></i>
+                                Study Groups
+                            </h4>
+                            <ul class="space-y-1 text-purple-700">
+                                <li>• Form study groups with classmates</li>
+                                <li>• Library study rooms available</li>
+                                <li>• AP exam prep groups</li>
+                                <li>• Subject-specific study sessions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-red-800 mb-3">
+                                <i class="fas fa-heart mr-2"></i>
+                                Support Services
+                            </h4>
+                            <ul class="space-y-1 text-red-700">
+                                <li>• Guidance counselors</li>
+                                <li>• Academic advisors</li>
+                                <li>• College counseling</li>
+                                <li>• Mental health resources</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-yellow-800 mb-2">Study Tips for Success:</h4>
+                        <ul class="list-disc pl-6 space-y-1 text-yellow-700">
+                            <li>Create a consistent study schedule</li>
+                            <li>Use active learning techniques (flashcards, practice problems)</li>
+                            <li>Take regular breaks during study sessions</li>
+                            <li>Find a quiet, dedicated study space</li>
+                            <li>Don't be afraid to ask for help when needed</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+            showModal(title, content);
+        }
+
+        // Club category modals
+        function showClubCategory(category) {
+            let title, content;
+            
+            switch(category) {
+                case 'academic':
+                    title = "Academic Clubs & Organizations";
+                    content = `
+                        <div class="space-y-4">
+                            <p class="text-gray-600 mb-6">Enhance your academic experience and build your resume with these intellectually stimulating clubs.</p>
+                            <!-- Add specific club details here -->
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <p class="text-blue-700">Detailed information about each academic club will be added here. This would include meeting times, requirements, activities, and how to join.</p>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                // Add other categories similarly...
+            }
+            
+            showModal(title, content);
+        }
+
+        // Feedback form
+        function showFeedbackForm() {
+            const title = "Send Feedback";
+            const content = `
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Your Name (Optional)</label>
+                        <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email (Optional)</label>
+                        <input type="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Grade Level</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option>Select your grade</option>
+                            <option>8th Grade</option>
+                            <option>9th Grade</option>
+                            <option>10th Grade</option>
+                            <option>11th Grade</option>
+                            <option>12th Grade</option>
+                            <option>Alumni</option>
+                            <option>Parent</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Feedback Type</label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option>General Feedback</option>
+                            <option>Report an Error</option>
+                            <option>Suggest New Content</option>
+                            <option>Ask a Question</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Your Message</label>
+                        <textarea rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Share your thoughts, suggestions, or questions..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition-colors">
+                        Send Feedback
+                    </button>
+                </form>
+            `;
+            showModal(title, content);
+        }
+
+        // Modal functions
+        function showModal(title, content) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('content-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('content-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Club search functionality
+        document.getElementById('club-search').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const clubCards = document.querySelectorAll('#clubs-container > div');
+            
+            clubCards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                if (text.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('content-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
